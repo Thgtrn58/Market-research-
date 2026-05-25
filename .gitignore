@@ -1,0 +1,3 @@
+# Market sizing data (per-project, shouldn't be committed)
+output/market_inputs.json
+output/market_output.json
